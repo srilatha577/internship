@@ -6,6 +6,7 @@
     <title>Document</title>
 </head>
 <body>
+     <h2>Document</h2>
     Enter your Date Of Birth<br><br>
 
     <input type = "date">
